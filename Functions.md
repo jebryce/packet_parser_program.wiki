@@ -1,6 +1,6 @@
 The two main functions of the parser are:
 
-parse_Packet.py,
+[parse_Packet.py](https://github.com/jebryce/packet_parser_program/wiki/parse_Packet.py),
 which contains the "tree" of methods used to parse data, and
 
 print_Packet.py,
